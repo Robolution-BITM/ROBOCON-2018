@@ -6,7 +6,7 @@ Unlike differential-drive robots, a three-wheel holonomic platform can translate
 
 ---
 
-![ROBOCON-2018](ROBOCON-20018.png)
+![ROBOCON-2018](ROBOCON-2018.png)
 
 ---
 
