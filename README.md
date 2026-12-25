@@ -6,6 +6,10 @@ Unlike differential-drive robots, a three-wheel holonomic platform can translate
 
 ---
 
+![ROBOCON-2018](ROBOCON-20018.png)
+
+---
+
 ## Key Features
 
 - **Full 3-DOF Planar Mobility:** Independent control of forward velocity ($v_x$), lateral strafing ($v_y$), and angular yaw rate ($\omega$).
